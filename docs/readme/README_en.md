@@ -39,14 +39,14 @@ Visit [GitHub Releases](https://github.com/robert820/desktop-icon-sync/releases/
 
 | File | Size | VirusTotal |
 | --- | --- | --- |
-| `DesktopIconSync-v1.0.0.exe` | `6.36 MB` | [VirusTotal](https://www.virustotal.com/gui/file/bf9ded4401606ff34deb9c7351552c12f974f4d86eb16650659e9cd2cd0fe4fa) |
+| `DesktopIconSync-v1.0.1.exe` | `6.35 MB` | [VirusTotal](https://www.virustotal.com/gui/file/5f19126b438df1b1b260298fae457571c69f2f70130f1041b4559f7cecc9042a) |
 
 <details><summary><strong>SHA-256 Hash and Verification Command</strong></summary>
 
-`bf9ded4401606ff34deb9c7351552c12f974f4d86eb16650659e9cd2cd0fe4fa`
+`5f19126b438df1b1b260298fae457571c69f2f70130f1041b4559f7cecc9042a`
 
 ```powershell
-certutil -hashfile DesktopIconSync-v1.0.0.exe SHA256
+certutil -hashfile DesktopIconSync-v1.0.1.exe SHA256
 ```
 
 </details>

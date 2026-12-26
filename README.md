@@ -29,7 +29,7 @@
 
 - **多份桌面配置快照**：為桌面圖示位置建立快照並加入備註，方便辨認不同時期的配置。
 - **還原圖示排列**：將快照中的圖示位置送給 Windows Explorer，依圖示顯示名稱比對後還原；桌面內容或顯示器配置改變時，建議先手動確認快照。
-- **選用 Google Drive 同步**：完成 Google OAuth 桌面應用程式設定並連線後，快照可同步到 Drive 的 appDataFolder 私人應用程式資料夾。
+- **選用 Google Drive 同步**：登入 Google 帳號授權後，快照可同步到 Drive 的 appDataFolder 私人應用程式資料夾（免手動申請 OAuth 憑證）。
 - **本機憑證保護與更新檔雜湊驗證**：OAuth 用戶端密碼與 refresh token 以 Windows DPAPI 保護；更新流程在安裝前比對更新清單中的 SHA-256。
 - **多語介面**：包含繁體中文、簡體中文、英文與日文介面文字。
 
@@ -39,14 +39,14 @@
 
 | 檔案 | 大小 | VirusTotal |
 | --- | --- | --- |
-| `DesktopIconSync-v1.0.0.exe` | `6.36 MB` | [VirusTotal](https://www.virustotal.com/gui/file/bf9ded4401606ff34deb9c7351552c12f974f4d86eb16650659e9cd2cd0fe4fa) |
+| `DesktopIconSync-v1.0.1.exe` | `6.35 MB` | [VirusTotal](https://www.virustotal.com/gui/file/5f19126b438df1b1b260298fae457571c69f2f70130f1041b4559f7cecc9042a) |
 
 <details><summary><strong>SHA-256 雜湊值與驗證指令</strong></summary>
 
-`bf9ded4401606ff34deb9c7351552c12f974f4d86eb16650659e9cd2cd0fe4fa`
+`5f19126b438df1b1b260298fae457571c69f2f70130f1041b4559f7cecc9042a`
 
 ```powershell
-certutil -hashfile DesktopIconSync-v1.0.0.exe SHA256
+certutil -hashfile DesktopIconSync-v1.0.1.exe SHA256
 ```
 
 </details>
