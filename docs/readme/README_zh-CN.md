@@ -55,8 +55,10 @@ certutil -hashfile DesktopIconSync-v1.0.1.exe SHA256
 
 | 操作系统 | 支持状态 | 说明 |
 | --- | --- | --- |
-| Windows 11 / 10 (64-bit / 32-bit) | 完整支持 | 支持多屏幕与高 DPI |
-| Windows 7 SP1 | 完整支持 | 免安装单一执行档 |
+| Windows 11 (64-bit) | 完整支持 | 支持多屏幕与高 DPI；启动、备份与还原已验证 |
+| Windows 10 (64-bit / 32-bit) | 完整支持 | 已实测启动、备份、还原与关闭（退出码 0） |
+| Windows 7 SP1 (64-bit / 32-bit) | 完整支持 | 已实测备份与还原；v1.0.1 已修复关闭异常（Win7 x86 实测退出码 0） |
+| Windows XP SP3 (32-bit) | 本地支持 | 已实测启动、繁中界面、本地备份与还原；不支持 Google 云端登录 |
 
 ## 支持与官方专页
 
