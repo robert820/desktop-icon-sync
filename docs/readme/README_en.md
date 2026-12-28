@@ -56,8 +56,9 @@ certutil -hashfile DesktopIconSync-v1.0.1.exe SHA256
 | OS | Support | Notes |
 | --- | --- | --- |
 | Windows 11 (64-bit) | Full Support | Multi-monitor & High-DPI supported; launch, backup, and restore verified |
-| Windows 10 (64-bit / 32-bit) | Full Support | Launch, backup, restore, and clean close (exit code 0) verified |
-| Windows 7 SP1 (64-bit / 32-bit) | Full Support | Backup and restore verified; v1.0.1 fixed close crash (Win7 x86 exit code 0) |
+| Windows 10 (64-bit / 32-bit) | Full Support | Launch, backup, restore, and v1.0.1 clean close (exit code 0) verified |
+| Windows 8.1 / 8 (64-bit / 32-bit) | Full Support | v1.0.1 launch and clean close (exit code 0) verified on 64/32-bit VMs |
+| Windows 7 SP1 (64-bit / 32-bit) | Full Support | Backup and restore verified; v1.0.1 clean close (0 Event ID 1000) verified on 64/32-bit VMs |
 | Windows XP SP3 (32-bit) | Local Only | Launch, Traditional Chinese UI, local backup and restore verified; no Google Drive sign-in |
 
 ## Support & Official Page
